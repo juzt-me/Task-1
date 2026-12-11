@@ -93,3 +93,4 @@ if __name__ == "__main__":
             break
         answer = ask(query, chunks, embeddings, embed_model)
         print(f"\nAnswer: {answer}\n")
+  
